@@ -62,12 +62,14 @@ EXP3_START_POINTS = 4  # number of different dual starting points for attainment
 EXP4_PATHS = 100_000  # Monte Carlo paths of the feedback SDE
 EXP4_STEPS_LIST = (25, 50, 100, 200, 400)  # time steps for the pathwise-uniqueness refinement study
 EXP4_PERTURBED_STARTS = 4  # dual starting points / solver initialisations used for the uniqueness check
+EXP4_COUPLING_PATHS = 20_000  # paths of the strong-error (common Brownian motion) refinement study
+EXP4_FD_STEP = 1e-5  # central difference step for the gradient formula check
 
 # ---------------------------------------------------------------- exp 5: strong convexity
 EXP5_RADIUS = 3.0  # radius of the ball of multipliers sampled for local strong convexity
 EXP5_SAMPLES = 60  # random multipliers / triples
 EXP5_PRICE_DIRS = 12  # price perturbation directions for the Lipschitz study
-EXP5_PRICE_RADII = (0.002, 0.005, 0.01, 0.02)  # price perturbation sizes |h|
+EXP5_PRICE_RADII = (0.0005, 0.001, 0.002, 0.004)  # price perturbation sizes |h|; larger perturbations leave the admissible set for the bounded-beta costs
 
 # ---------------------------------------------------------------- exp 6: AW_2 continuity
 EXP6_PATHS = 40_000  # Monte Carlo paths of the coupled SDEs

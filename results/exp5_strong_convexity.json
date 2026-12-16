@@ -1,0 +1,114 @@
+{
+  "log_martingale": {
+    "strong_convexity": {
+      "triples": 60,
+      "min_convexity_gap": 0.0007215804627035416,
+      "best_modulus_m_K": 0.0015817916704685697,
+      "median_modulus": 0.01261269123088016,
+      "min_hessian_eigenvalue": 5.059513413079167e-05,
+      "max_hessian_eigenvalue": 0.1325080800411247,
+      "hessian_samples": 20
+    },
+    "stability": {
+      "lambda_star": [
+        -0.23097959279701313,
+        -0.15676399368053784,
+        -0.2028173563790549,
+        1.0913306386439934,
+        -0.02957433367896243,
+        0.813008208394478
+      ],
+      "V_pi": 0.0310825255017792,
+      "dual_optimiser_spread_over_starts": 3.426538636164267e-10,
+      "hessian_inverse_norm_at_lambda_star": 251.45822857263028,
+      "L_U_estimate": 322.1367869908063,
+      "perturbed_prices_calibrated": 48,
+      "by_radius": {
+        "0.0005": {
+          "max_lipschitz_ratio": 184.42636260970903,
+          "min_remainder": 2.985718254301141e-06,
+          "max_remainder_over_r2": 82.01850142667872,
+          "max_calibration_grad_error": 5.1728898942116075e-12
+        },
+        "0.001": {
+          "max_lipschitz_ratio": 193.70616393063392,
+          "min_remainder": 1.1956893237076785e-05,
+          "max_remainder_over_r2": 83.83693097690235,
+          "max_calibration_grad_error": 7.676762003860915e-12
+        },
+        "0.002": {
+          "max_lipschitz_ratio": 226.10927275276572,
+          "min_remainder": 4.79443817365012e-05,
+          "max_remainder_over_r2": 89.36341493087234,
+          "max_calibration_grad_error": 3.433642259409453e-12
+        },
+        "0.004": {
+          "max_lipschitz_ratio": 322.1367869908063,
+          "min_remainder": 0.00019278668830641915,
+          "max_remainder_over_r2": 103.1827053048076,
+          "max_calibration_grad_error": 6.766844029559849e-12
+        }
+      },
+      "remainder_nonnegative": true,
+      "remainder_below_L_U_half_h2": true,
+      "remainder_over_r2_max": 103.1827053048076,
+      "half_hessian_inverse_norm": 125.72911428631514
+    }
+  },
+  "box_quadratic": {
+    "strong_convexity": {
+      "triples": 60,
+      "min_convexity_gap": 0.0004111322693902686,
+      "best_modulus_m_K": 0.0006831272917817804,
+      "median_modulus": 0.05251816854968233,
+      "min_hessian_eigenvalue": 2.9028323176779066e-10,
+      "max_hessian_eigenvalue": 0.9054214189265339,
+      "hessian_samples": 20
+    },
+    "stability": {
+      "lambda_star": [
+        -0.011042060733791043,
+        -0.008112242575802658,
+        -0.011264611648991991,
+        0.06062432491844316,
+        0.0005526202586676365,
+        0.023944629090432185
+      ],
+      "V_pi": 0.0012662758678897911,
+      "dual_optimiser_spread_over_starts": 4.961309141293668e-15,
+      "hessian_inverse_norm_at_lambda_star": 10.838954738950923,
+      "L_U_estimate": 14.512870815879358,
+      "perturbed_prices_calibrated": 48,
+      "by_radius": {
+        "0.0005": {
+          "max_lipschitz_ratio": 7.832307980396176,
+          "min_remainder": 1.3830552188441085e-07,
+          "max_remainder_over_r2": 2.8996763777198313,
+          "max_calibration_grad_error": 1.97879213015284e-12
+        },
+        "0.001": {
+          "max_lipschitz_ratio": 9.117832130123638,
+          "min_remainder": 5.533093281847974e-07,
+          "max_remainder_over_r2": 3.1963154936428055,
+          "max_calibration_grad_error": 7.093575726813128e-12
+        },
+        "0.002": {
+          "max_lipschitz_ratio": 11.399981618686478,
+          "min_remainder": 2.227344691723248e-06,
+          "max_remainder_over_r2": 3.713718634955534,
+          "max_calibration_grad_error": 1.5563800248585835e-12
+        },
+        "0.004": {
+          "max_lipschitz_ratio": 14.512870815879358,
+          "min_remainder": 8.989987802191028e-06,
+          "max_remainder_over_r2": 4.5425692255409205,
+          "max_calibration_grad_error": 1.9883816815280397e-12
+        }
+      },
+      "remainder_nonnegative": true,
+      "remainder_below_L_U_half_h2": true,
+      "remainder_over_r2_max": 4.5425692255409205,
+      "half_hessian_inverse_norm": 5.419477369475461
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "log_martingale": {
+    "dual_optimiser_spread_over_starts": 5.162227312283107e-10,
+    "lambda_star": [
+      -0.23097959279701313,
+      -0.15676399368053784,
+      -0.2028173563790549,
+      1.0913306386439934,
+      -0.02957433367896243,
+      0.813008208394478
+    ],
+    "first_order_condition_error": 5.81325265702759e-12,
+    "primal_vs_feedback_total_variation_at_maturities": [
+      2.0011573989167864e-06,
+      3.0739228954669846e-06
+    ],
+    "w1_euler_vs_fokker_planck_by_steps": {
+      "50": [
+        0.005779863261534044,
+        0.006000683306791868
+      ],
+      "100": [
+        0.005373499253639554,
+        0.00521047912265709
+      ],
+      "400": [
+        0.00517102129821366,
+        0.00523893172867585
+      ]
+    },
+    "w1_between_independent_runs": [
+      0.0005433634339809,
+      0.0010189258471453887
+    ],
+    "strong_error_vs_finest": {
+      "25": {
+        "rms_sup_error": 0.019293175346623177,
+        "rms_terminal_error": 0.016890271024956008
+      },
+      "50": {
+        "rms_sup_error": 0.015120616817926306,
+        "rms_terminal_error": 0.012688127540483821
+      },
+      "100": {
+        "rms_sup_error": 0.010832838983787533,
+        "rms_terminal_error": 0.008680894958682819
+      },
+      "200": {
+        "rms_sup_error": 0.006778823287756663,
+        "rms_terminal_error": 0.005161702599972257
+      }
+    },
+    "gradient_formula": {
+      "lambda_star": {
+        "max_abs_linearised_minus_fd": 2.0098644970545365e-12,
+        "max_abs_linearised_minus_flow": 2.498001805406602e-16,
+        "max_abs_monte_carlo_minus_linearised": 0.0009215620652522488,
+        "max_monte_carlo_z_score": 3.0739501234068776
+      },
+      "random_lambda": {
+        "max_abs_linearised_minus_fd": 2.585917591169107e-12,
+        "max_abs_linearised_minus_flow": 2.220446049250313e-16,
+        "max_abs_monte_carlo_minus_linearised": 0.0011531142659312044,
+        "max_monte_carlo_z_score": 2.631298792381438
+      }
+    }
+  },
+  "box_quadratic": {
+    "dual_optimiser_spread_over_starts": 2.8041164767782234e-11,
+    "lambda_star": [
+      -0.011042060733791043,
+      -0.008112242575802658,
+      -0.011264611648991991,
+      0.06062432491844316,
+      0.0005526202586676365,
+      0.023944629090432185
+    ],
+    "first_order_condition_error": 7.771561172376096e-16,
+    "primal_vs_feedback_total_variation_at_maturities": [
+      9.636245793918434e-06,
+      1.8429363217092216e-05
+    ],
+    "w1_euler_vs_fokker_planck_by_steps": {
+      "50": [
+        0.006858338170888391,
+        0.005668339261965038
+      ],
+      "100": [
+        0.006095257474653141,
+        0.005174270749688754
+      ],
+      "400": [
+        0.005469311054011988,
+        0.0052813415897704245
+      ]
+    },
+    "w1_between_independent_runs": [
+      0.0005247977409865066,
+      0.0009731764771020433
+    ],
+    "strong_error_vs_finest": {
+      "25": {
+        "rms_sup_error": 0.020652077965570264,
+        "rms_terminal_error": 0.017388228031530048
+      },
+      "50": {
+        "rms_sup_error": 0.016275801427717142,
+        "rms_terminal_error": 0.01302226847190459
+      },
+      "100": {
+        "rms_sup_error": 0.011958034733948391,
+        "rms_terminal_error": 0.009044742106498213
+      },
+      "200": {
+        "rms_sup_error": 0.007669124455369023,
+        "rms_terminal_error": 0.005521023786331643
+      }
+    },
+    "gradient_formula": {
+      "lambda_star": {
+        "max_abs_linearised_minus_fd": 3.093060266246006e-09,
+        "max_abs_linearised_minus_flow": 1.6653345369377348e-16,
+        "max_abs_monte_carlo_minus_linearised": 0.0011959963530782658,
+        "max_monte_carlo_z_score": 3.90418148173904
+      },
+      "random_lambda": {
+        "max_abs_linearised_minus_fd": 4.47286513383105e-11,
+        "max_abs_linearised_minus_flow": 3.3306690738754696e-16,
+        "max_abs_monte_carlo_minus_linearised": 0.002681666149279782,
+        "max_monte_carlo_z_score": 5.19279213002952
+      }
+    }
+  }
+}

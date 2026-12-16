@@ -50,3 +50,42 @@ def simulate(
                 observer(edges[p] + k * dt, edges[p] + (k + 1) * dt, x, x_new, [c[0] for c in coeffs], [c[1] for c in coeffs], dt)
             x = x_new
     return x
+
+
+def strong_refinement_errors(problem: Problem, fields: Fields, levels: Sequence[int], n_paths: int, seed: int) -> dict:
+    """Strong error of Euler solutions of one feedback SDE driven by a common Brownian motion (Corollary 3.3).
+
+    ``levels`` are Euler steps per maturity interval; the last (finest) level is the reference and every
+    level must divide it. Coarse increments are sums of the finest increments, so all levels follow the
+    same Brownian path. Returns, per coarse level, the root-mean-square over paths of sup_t |X^level - X^ref|
+    over the coarse nodes and of the terminal error.
+    """
+    fine = levels[-1]
+    if any(fine % lv for lv in levels):
+        raise ValueError("every level must divide the finest level")
+    rng = np.random.default_rng(seed)
+    edges = np.concatenate([[0.0], problem.maturities])
+    incr = [np.sqrt((edges[p + 1] - edges[p]) / fine) * rng.standard_normal((fine, n_paths)) for p in range(problem.P)]
+
+    def run(level: int) -> np.ndarray:
+        r = fine // level
+        nodes: list[np.ndarray] = []
+
+        def noise(p: int, k: int, dt: float) -> np.ndarray:
+            return incr[p][k * r:(k + 1) * r].sum(axis=0)
+
+        def observe(t0: float, t1: float, xl: list, xr: list, al: list, bl: list, dt: float) -> None:
+            nodes.append(xr[0].copy())
+
+        simulate(problem, [fields], level, n_paths, seed, observer=observe, noise=noise)
+        return np.stack(nodes).reshape(problem.P, level, n_paths)
+
+    ref = run(fine)
+    out: dict = {}
+    for lv in levels[:-1]:
+        r = fine // lv
+        x = run(lv)
+        diff = x - ref[:, r - 1::r, :]
+        out[lv] = {"rms_sup_error": float(np.sqrt(np.mean(np.max(diff**2, axis=(0, 1))))),
+                   "rms_terminal_error": float(np.sqrt(np.mean(diff[-1, -1] ** 2)))}
+    return out
