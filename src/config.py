@@ -96,6 +96,7 @@ EXP8_PATHS = 40_000  # Monte Carlo paths
 EXP8_STEPS = 400  # Euler steps
 EXP8_EXTRA_STRIKES = (0.8, 0.85, 0.95, 1.05, 1.15, 1.2)  # non-calibration put strikes
 EXP8_EXTRA_TIMES = (0.25, 0.75)  # non-calibration maturities
+EXP8_PRICE_SCALES = (0.004, 0.002, 0.001, 0.0005, 0.00025)  # |pi_n - pi| along the sequence pi_n -> pi in int(P)
+EXP8_HEDGE_STRIKE = 1.0  # strike K of the hedged put G = (K - e^{X_T})^+; its log-coordinate Lipschitz constant is L = K
 EXP8_HEDGE_CAP = 3.0  # k: bound |theta_t| <= k on the hedging strategy
-EXP8_HEDGE_STEPS = 100  # rebalancing dates of the discrete hedge
 EXP8_HEDGE_CAPITAL_SHIFT = 0.0  # extra initial capital added to the model price m

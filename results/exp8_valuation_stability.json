@@ -1,0 +1,318 @@
+{
+  "log_martingale": {
+    "rows": [
+      {
+        "price_distance": 0.004,
+        "lambda_distance": 0.4620436922201713,
+        "E_sup_sq_distance_sqrt": 0.01384962490793882,
+        "max_put_price_difference_noncalibrated_strikes_and_times": 0.0030784770504316827,
+        "max_call_price_difference_via_parity": 0.0029989941167387624,
+        "max_forward_difference": 7.948293369297588e-05,
+        "put_difference_bound_K_sqrt_E_sup_sq": 0.01661954988952658,
+        "payoffs": {
+          "lookback_max": {
+            "abs_price_difference": 0.003652055049432392,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.01384962490793882,
+            "mean_abs_coupled_difference": 0.0043618376273464226
+          },
+          "time_average_X": {
+            "abs_price_difference": 0.0005468943362688713,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.01384962490793882,
+            "mean_abs_coupled_difference": 0.0027560645878129163
+          },
+          "asian_put_K1": {
+            "abs_price_difference": 0.0007183099449917128,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.01384962490793882,
+            "mean_abs_coupled_difference": 0.001198671146282434
+          }
+        },
+        "hedge_error_P": 0.00030982788076243725,
+        "hedge_error_Q": 0.00041732229871699794,
+        "hedge_error_transfer": 0.00010749441795456069,
+        "hedge_transfer_constant_estimate": 0.001940385004451334
+      },
+      {
+        "price_distance": 0.002,
+        "lambda_distance": 0.20863077030411242,
+        "E_sup_sq_distance_sqrt": 0.0068405392880039285,
+        "max_put_price_difference_noncalibrated_strikes_and_times": 0.0015124714452835197,
+        "max_call_price_difference_via_parity": 0.001477012599049976,
+        "max_forward_difference": 3.5458846233460406e-05,
+        "put_difference_bound_K_sqrt_E_sup_sq": 0.008208647145604714,
+        "payoffs": {
+          "lookback_max": {
+            "abs_price_difference": 0.0018265315380068274,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.0068405392880039285,
+            "mean_abs_coupled_difference": 0.0021771643583542227
+          },
+          "time_average_X": {
+            "abs_price_difference": 0.00027715661127691355,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.0068405392880039285,
+            "mean_abs_coupled_difference": 0.0013751013616454927
+          },
+          "asian_put_K1": {
+            "abs_price_difference": 0.0003714345035770111,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.0068405392880039285,
+            "mean_abs_coupled_difference": 0.0005984894964545324
+          }
+        },
+        "hedge_error_P": 0.00030982788076243725,
+        "hedge_error_Q": 0.00032893343515522837,
+        "hedge_error_transfer": 1.9105554392791115e-05,
+        "hedge_transfer_constant_estimate": 0.0006982473745270354
+      },
+      {
+        "price_distance": 0.001,
+        "lambda_distance": 0.1001235299560713,
+        "E_sup_sq_distance_sqrt": 0.003393263428429578,
+        "max_put_price_difference_noncalibrated_strikes_and_times": 0.000749573193400882,
+        "max_call_price_difference_via_parity": 0.0007335802941030867,
+        "max_forward_difference": 1.5992899297767593e-05,
+        "put_difference_bound_K_sqrt_E_sup_sq": 0.004071916114115493,
+        "payoffs": {
+          "lookback_max": {
+            "abs_price_difference": 0.0009131039327990802,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.003393263428429578,
+            "mean_abs_coupled_difference": 0.0010879378751430203
+          },
+          "time_average_X": {
+            "abs_price_difference": 0.00013937637701184487,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.003393263428429578,
+            "mean_abs_coupled_difference": 0.0006873451125972348
+          },
+          "asian_put_K1": {
+            "abs_price_difference": 0.00018787936164810402,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.003393263428429578,
+            "mean_abs_coupled_difference": 0.00029922332720415666
+          }
+        },
+        "hedge_error_P": 0.00030982788076243725,
+        "hedge_error_Q": 0.0003102754487682735,
+        "hedge_error_transfer": 4.475680058362583e-07,
+        "hedge_transfer_constant_estimate": 3.2974746529139606e-05
+      },
+      {
+        "price_distance": 0.0005,
+        "lambda_distance": 0.04948552247559936,
+        "E_sup_sq_distance_sqrt": 0.001693477936554805,
+        "max_put_price_difference_noncalibrated_strikes_and_times": 0.00037388255032644313,
+        "max_call_price_difference_via_parity": 0.0003660856872140794,
+        "max_forward_difference": 7.796863112363717e-06,
+        "put_difference_bound_K_sqrt_E_sup_sq": 0.002032173523865766,
+        "payoffs": {
+          "lookback_max": {
+            "abs_price_difference": 0.0004568655437545557,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.001693477936554805,
+            "mean_abs_coupled_difference": 0.000544203290984594
+          },
+          "time_average_X": {
+            "abs_price_difference": 6.992834656474341e-05,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.001693477936554805,
+            "mean_abs_coupled_difference": 0.00034394255779293784
+          },
+          "asian_put_K1": {
+            "abs_price_difference": 9.433033512442539e-05,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.001693477936554805,
+            "mean_abs_coupled_difference": 0.00014973557239692805
+          }
+        },
+        "hedge_error_P": 0.00030982788076243725,
+        "hedge_error_Q": 0.0003079741087154541,
+        "hedge_error_transfer": -1.8537720469831583e-06,
+        "hedge_transfer_constant_estimate": 0.0002736634483048616
+      },
+      {
+        "price_distance": 0.00025,
+        "lambda_distance": 0.024672128583375745,
+        "E_sup_sq_distance_sqrt": 0.0008463310568938601,
+        "max_put_price_difference_noncalibrated_strikes_and_times": 0.00018678432303367853,
+        "max_call_price_difference_via_parity": 0.00018298984350906267,
+        "max_forward_difference": 3.79447952447709e-06,
+        "put_difference_bound_K_sqrt_E_sup_sq": 0.0010155972682726322,
+        "payoffs": {
+          "lookback_max": {
+            "abs_price_difference": 0.00022861827424887387,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.0008463310568938601,
+            "mean_abs_coupled_difference": 0.0002723834921434229
+          },
+          "time_average_X": {
+            "abs_price_difference": 3.501493148290931e-05,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.0008463310568938601,
+            "mean_abs_coupled_difference": 0.00017207090565480953
+          },
+          "asian_put_K1": {
+            "abs_price_difference": 4.724161144063698e-05,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.0008463310568938601,
+            "mean_abs_coupled_difference": 7.492066710271069e-05
+          }
+        },
+        "hedge_error_P": 0.00030982788076243725,
+        "hedge_error_Q": 0.00030847194970584207,
+        "hedge_error_transfer": -1.3559310565951872e-06,
+        "hedge_transfer_constant_estimate": 0.0004005321102039024
+      }
+    ],
+    "loglog_slope_put_difference_vs_price_distance": 1.0101793929988285,
+    "put_difference_below_coupling_bound": true,
+    "payoff_differences_below_coupling_bound": true,
+    "hedge_transfer_within_c_k_L_AW2_with_c_le_1": true
+  },
+  "box_quadratic": {
+    "rows": [
+      {
+        "price_distance": 0.004,
+        "lambda_distance": 0.024410671820847545,
+        "E_sup_sq_distance_sqrt": 0.014182731324322457,
+        "max_put_price_difference_noncalibrated_strikes_and_times": 0.0030706979933706746,
+        "max_call_price_difference_via_parity": 0.0015029012996570223,
+        "max_forward_difference": 0.0015677966937137633,
+        "put_difference_bound_K_sqrt_E_sup_sq": 0.01701927758918695,
+        "payoffs": {
+          "lookback_max": {
+            "abs_price_difference": 0.0015054863329231347,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.014182731324322457,
+            "mean_abs_coupled_difference": 0.0028246074351696523
+          },
+          "time_average_X": {
+            "abs_price_difference": 0.001093367119246358,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.014182731324322457,
+            "mean_abs_coupled_difference": 0.002532458255117757
+          },
+          "asian_put_K1": {
+            "abs_price_difference": 0.000615722384977019,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.014182731324322457,
+            "mean_abs_coupled_difference": 0.0012075423432425863
+          }
+        },
+        "hedge_error_P": 1.7978126623161213e-06,
+        "hedge_error_Q": 1.8551294648222527e-05,
+        "hedge_error_transfer": 1.6753481985906407e-05,
+        "hedge_transfer_constant_estimate": 0.00029531480225489573
+      },
+      {
+        "price_distance": 0.002,
+        "lambda_distance": 0.010704273245847473,
+        "E_sup_sq_distance_sqrt": 0.007178180393429272,
+        "max_put_price_difference_noncalibrated_strikes_and_times": 0.0015019526004391437,
+        "max_call_price_difference_via_parity": 0.0007200466345562706,
+        "max_forward_difference": 0.0007819059658829008,
+        "put_difference_bound_K_sqrt_E_sup_sq": 0.008613816472115126,
+        "payoffs": {
+          "lookback_max": {
+            "abs_price_difference": 0.0007465733747549924,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.007178180393429272,
+            "mean_abs_coupled_difference": 0.0014282813904024502
+          },
+          "time_average_X": {
+            "abs_price_difference": 0.0005435134728963434,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.007178180393429272,
+            "mean_abs_coupled_difference": 0.0012745675316177506
+          },
+          "asian_put_K1": {
+            "abs_price_difference": 0.00032166840886270595,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.007178180393429272,
+            "mean_abs_coupled_difference": 0.0006092830522437456
+          }
+        },
+        "hedge_error_P": 1.7978126623161213e-06,
+        "hedge_error_Q": 5.739072216592866e-06,
+        "hedge_error_transfer": 3.941259554276745e-06,
+        "hedge_transfer_constant_estimate": 0.0001372652726129757
+      },
+      {
+        "price_distance": 0.001,
+        "lambda_distance": 0.004883353394153115,
+        "E_sup_sq_distance_sqrt": 0.003666907251558415,
+        "max_put_price_difference_noncalibrated_strikes_and_times": 0.0007382651966940657,
+        "max_call_price_difference_via_parity": 0.0003504338315416522,
+        "max_forward_difference": 0.0003878313651525245,
+        "put_difference_bound_K_sqrt_E_sup_sq": 0.004400288701870097,
+        "payoffs": {
+          "lookback_max": {
+            "abs_price_difference": 0.0003717430183341166,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.003666907251558415,
+            "mean_abs_coupled_difference": 0.0007291152962212503
+          },
+          "time_average_X": {
+            "abs_price_difference": 0.00026945393192536593,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.003666907251558415,
+            "mean_abs_coupled_difference": 0.0006475880596626394
+          },
+          "asian_put_K1": {
+            "abs_price_difference": 0.00016260032697344547,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.003666907251558415,
+            "mean_abs_coupled_difference": 0.00030917928193930564
+          }
+        },
+        "hedge_error_P": 1.7978126623161213e-06,
+        "hedge_error_Q": 2.870341988428591e-06,
+        "hedge_error_transfer": 1.0725293261124699e-06,
+        "hedge_transfer_constant_estimate": 7.31222016630398e-05
+      },
+      {
+        "price_distance": 0.0005,
+        "lambda_distance": 0.0023006530500663557,
+        "E_sup_sq_distance_sqrt": 0.001839692860721692,
+        "max_put_price_difference_noncalibrated_strikes_and_times": 0.0003660469818798917,
+        "max_call_price_difference_via_parity": 0.00017320651714913815,
+        "max_forward_difference": 0.00019284046473078131,
+        "put_difference_bound_K_sqrt_E_sup_sq": 0.00220763143286603,
+        "payoffs": {
+          "lookback_max": {
+            "abs_price_difference": 0.0001868620866489582,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.001839692860721692,
+            "mean_abs_coupled_difference": 0.0003616328355052863
+          },
+          "time_average_X": {
+            "abs_price_difference": 0.00013402008114884518,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.001839692860721692,
+            "mean_abs_coupled_difference": 0.00032111311113401956
+          },
+          "asian_put_K1": {
+            "abs_price_difference": 8.36254732154477e-05,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.001839692860721692,
+            "mean_abs_coupled_difference": 0.00015381231111252
+          }
+        },
+        "hedge_error_P": 1.7978126623161213e-06,
+        "hedge_error_Q": 2.1523997667791286e-06,
+        "hedge_error_transfer": 3.5458710446300724e-07,
+        "hedge_transfer_constant_estimate": 4.8185639031602604e-05
+      },
+      {
+        "price_distance": 0.00025,
+        "lambda_distance": 0.0011119644993345975,
+        "E_sup_sq_distance_sqrt": 0.0009205850385908445,
+        "max_put_price_difference_noncalibrated_strikes_and_times": 0.00018222088578268014,
+        "max_call_price_difference_via_parity": 8.613521520350886e-05,
+        "max_forward_difference": 9.60856705792823e-05,
+        "put_difference_bound_K_sqrt_E_sup_sq": 0.0011047020463090134,
+        "payoffs": {
+          "lookback_max": {
+            "abs_price_difference": 9.377385463724332e-05,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.0009205850385908445,
+            "mean_abs_coupled_difference": 0.00018008818930541196
+          },
+          "time_average_X": {
+            "abs_price_difference": 6.683734718536003e-05,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.0009205850385908445,
+            "mean_abs_coupled_difference": 0.00015985017930357926
+          },
+          "asian_put_K1": {
+            "abs_price_difference": 4.243846565500421e-05,
+            "coupling_bound_K_sqrt_E_sup_sq": 0.0009205850385908445,
+            "mean_abs_coupled_difference": 7.67273236848218e-05
+          }
+        },
+        "hedge_error_P": 1.7978126623161213e-06,
+        "hedge_error_Q": 1.951502400738032e-06,
+        "hedge_error_transfer": 1.5368973842191087e-07,
+        "hedge_transfer_constant_estimate": 4.173697485274321e-05
+      }
+    ],
+    "loglog_slope_put_difference_vs_price_distance": 1.0186351341935183,
+    "put_difference_below_coupling_bound": true,
+    "payoff_differences_below_coupling_bound": true,
+    "hedge_transfer_within_c_k_L_AW2_with_c_le_1": true
+  }
+}
