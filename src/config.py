@@ -74,13 +74,22 @@ EXP5_PRICE_RADII = (0.0005, 0.001, 0.002, 0.004)  # price perturbation sizes |h|
 # ---------------------------------------------------------------- exp 6: AW_2 continuity
 EXP6_PATHS = 40_000  # Monte Carlo paths of the coupled SDEs
 EXP6_STEPS = 400  # Euler steps on [0, T] for the coupled SDEs
-EXP6_PRICE_SCALES = (0.02, 0.01, 0.005, 0.0025, 0.00125)  # |pi_n - pi| along the sequence
+EXP6_PRICE_SCALES = (0.004, 0.002, 0.001, 0.0005, 0.00025)  # |pi_n - pi| along the sequence; kept small so pi_n stays in int(P) for the bounded-beta costs
 EXP6_DIRECTION_SEED = 7  # seed of the direction pi_n = pi + scale * direction
 
 # ---------------------------------------------------------------- exp 7: calibration
 EXP7_PATHS = 400_000  # Monte Carlo paths for the reconstructed law
 EXP7_STEPS = 400  # Euler steps for the reconstructed law
+EXP7_HESTON_PATHS = 400_000  # Monte Carlo paths for the Heston target prices
+EXP7_HESTON_STEPS = 200  # Euler steps per maturity interval for the Heston target prices
 EXP7_PRICE_TOL = 1e-9  # tolerance on sup|grad Phi_0(lambda*) - pi|
+
+# Heston reference model for target prices (Section 3.1 leaves the reference model open)
+HESTON_KAPPA = 2.0  # mean reversion speed of the variance; not specified in the paper
+HESTON_THETA = 0.09  # long-run variance; not specified in the paper
+HESTON_XI = 0.3  # volatility of variance; not specified in the paper
+HESTON_RHO = -0.5  # spot/variance correlation; not specified in the paper
+HESTON_V0 = 0.08  # initial variance; not specified in the paper
 
 # ---------------------------------------------------------------- exp 8: valuation stability / hedging
 EXP8_PATHS = 40_000  # Monte Carlo paths

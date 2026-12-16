@@ -89,3 +89,36 @@ def strong_refinement_errors(problem: Problem, fields: Fields, levels: Sequence[
         out[lv] = {"rms_sup_error": float(np.sqrt(np.mean(np.max(diff**2, axis=(0, 1))))),
                    "rms_terminal_error": float(np.sqrt(np.mean(diff[-1, -1] ** 2)))}
     return out
+
+
+def coupled_aw2_cost(problem: Problem, fields_n: Fields, fields: Fields, steps_per_interval: int, n_paths: int, seed: int) -> dict:
+    """Cost of the bicausal coupling Law(X^n, X) of the feedback SDEs (89) driven by one Brownian motion.
+
+    Returns Monte Carlo estimates of the AW_2 upper bound E[int ||sigma^n - sigma||^2 dt] +
+    E[(int |alpha^n - alpha| dt)^2] (Definition 3.2, eq. (97)), of J_n = E[int (|d alpha|^2 + ||d sigma||^2) dt]
+    (eq. (100)), of E[sup_t |X^n_t - X_t|^2] (eq. (96)) and of the coupled squared distances at the maturities.
+    """
+    n_p = problem.P
+    state = {"sig2": np.zeros(n_paths), "alpha_abs": np.zeros(n_paths), "alpha2": np.zeros(n_paths),
+             "sup": np.zeros(n_paths), "maturity": [], "count": 0}
+    total_steps = n_p * steps_per_interval
+
+    def observe(t0: float, t1: float, xl: list, xr: list, al: list, bl: list, dt: float) -> None:
+        ds = np.sqrt(bl[0]) - np.sqrt(bl[1])
+        da = al[0] - al[1]
+        state["sig2"] += ds**2 * dt
+        state["alpha_abs"] += np.abs(da) * dt
+        state["alpha2"] += da**2 * dt
+        state["sup"] = np.maximum(state["sup"], np.abs(xr[0] - xr[1]))
+        state["count"] += 1
+        if state["count"] % steps_per_interval == 0:
+            state["maturity"].append(float(np.mean((xr[0] - xr[1]) ** 2)))
+
+    simulate(problem, [fields_n, fields], steps_per_interval, n_paths, seed, observer=observe)
+    assert state["count"] == total_steps
+    return {
+        "aw2_squared_cost": float(np.mean(state["sig2"]) + np.mean(state["alpha_abs"] ** 2)),
+        "J_n": float(np.mean(state["sig2"] + state["alpha2"])),
+        "E_sup_sq_distance": float(np.mean(state["sup"] ** 2)),
+        "coupled_sq_distance_at_maturities": state["maturity"],
+    }

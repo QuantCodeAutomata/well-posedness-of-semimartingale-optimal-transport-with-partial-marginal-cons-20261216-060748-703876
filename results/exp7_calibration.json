@@ -1,0 +1,178 @@
+{
+  "log_martingale": {
+    "black_scholes_closed_form_vs_pde_reference_sup": 0.00020276444405939453,
+    "black_scholes": {
+      "target": "black_scholes",
+      "target_prices": [
+        [
+          0.02841158673968963,
+          0.07043197772238713,
+          0.13441214706399252
+        ],
+        [
+          0.07158580892433619,
+          0.1208675356647988,
+          0.18303880669769457
+        ]
+      ],
+      "lambda_star": [
+        -0.23391221940389673,
+        -0.15000495273556835,
+        -0.2052851720033352,
+        1.0878022369402294,
+        -0.021547954624861254,
+        0.8098734582336522
+      ],
+      "dual_value_V": 0.031181344041329634,
+      "lbfgs_iterations": 14,
+      "newton_iterations": 1,
+      "cascade_solves": 18,
+      "calibration_seconds": 2.1305339336395264,
+      "grad_error_sup": 3.9825920339353615e-12,
+      "tolerance_met": true,
+      "fokker_planck_price_error_sup": 3.9825920339353615e-12,
+      "linearised_vs_fokker_planck_sup": 8.326672684688674e-17,
+      "mc_price_error_sup": 0.0006664514689443679,
+      "mc_std_error_max": 0.0002749174613535695,
+      "mc_max_abs_zscore": 4.438987936567208,
+      "warm_start_newton_iterations": 2,
+      "warm_start_lbfgs_iterations": 6,
+      "warm_start_grad_error": 1.1102230246251565e-16,
+      "beta_range": [
+        0.014741661834643247,
+        0.35736724105745415
+      ]
+    },
+    "heston": {
+      "target": "heston",
+      "target_prices": [
+        [
+          0.03866184367032897,
+          0.08017214112792309,
+          0.14124554834085318
+        ],
+        [
+          0.06811685033692025,
+          0.11404688820554898,
+          0.17383525607784747
+        ]
+      ],
+      "lambda_star": [
+        0.22974993163016555,
+        -0.03907566020819105,
+        -0.025757950113536574,
+        0.9206563051105262,
+        -0.005678607144579494,
+        0.30482929199955183
+      ],
+      "dual_value_V": 0.02084681675037274,
+      "lbfgs_iterations": 15,
+      "newton_iterations": 2,
+      "cascade_solves": 20,
+      "calibration_seconds": 3.207294464111328,
+      "grad_error_sup": 1.942890293094024e-16,
+      "tolerance_met": true,
+      "fokker_planck_price_error_sup": 1.942890293094024e-16,
+      "linearised_vs_fokker_planck_sup": 1.3877787807814457e-16,
+      "mc_price_error_sup": 0.00047087312948465576,
+      "mc_std_error_max": 0.0002764445940273423,
+      "mc_max_abs_zscore": 2.797932594278095,
+      "warm_start_newton_iterations": 2,
+      "warm_start_lbfgs_iterations": 4,
+      "warm_start_grad_error": 1.1102230246251565e-16,
+      "beta_range": [
+        0.02341186180633736,
+        0.3531610582611246
+      ]
+    },
+    "heston_price_std_error_max": 0.00029474141015418
+  },
+  "box_quadratic": {
+    "black_scholes_closed_form_vs_pde_reference_sup": 0.00020276444405939453,
+    "black_scholes": {
+      "target": "black_scholes",
+      "target_prices": [
+        [
+          0.02841158673968963,
+          0.07043197772238713,
+          0.13441214706399252
+        ],
+        [
+          0.07158580892433619,
+          0.1208675356647988,
+          0.18303880669769457
+        ]
+      ],
+      "lambda_star": [
+        -0.011121243010095608,
+        -0.007883481661022002,
+        -0.011340392786436703,
+        0.06048312443756579,
+        0.0008871443038746787,
+        0.023816704895565827
+      ],
+      "dual_value_V": 0.001270308677587052,
+      "lbfgs_iterations": 14,
+      "newton_iterations": 2,
+      "cascade_solves": 19,
+      "calibration_seconds": 2.7558484077453613,
+      "grad_error_sup": 7.216449660063518e-16,
+      "tolerance_met": true,
+      "fokker_planck_price_error_sup": 7.216449660063518e-16,
+      "linearised_vs_fokker_planck_sup": 1.3877787807814457e-16,
+      "mc_price_error_sup": 0.0008542092146002211,
+      "mc_std_error_max": 0.0002709195356207807,
+      "mc_max_abs_zscore": 5.700576485409553,
+      "warm_start_newton_iterations": 2,
+      "warm_start_lbfgs_iterations": 2,
+      "warm_start_grad_error": 2.3262364257092827e-12,
+      "beta_range": [
+        0.01,
+        0.36
+      ]
+    },
+    "heston": {
+      "target": "heston",
+      "target_prices": [
+        [
+          0.03866184367032897,
+          0.08017214112792309,
+          0.14124554834085318
+        ],
+        [
+          0.06811685033692025,
+          0.11404688820554898,
+          0.17383525607784747
+        ]
+      ],
+      "lambda_star": [
+        0.01583742668062664,
+        -0.0022176354518300043,
+        -0.00153931275871774,
+        0.044584976905337366,
+        -0.0010515036920458489,
+        0.008071741902998279
+      ],
+      "dual_value_V": 0.0008601351024329048,
+      "lbfgs_iterations": 12,
+      "newton_iterations": 2,
+      "cascade_solves": 19,
+      "calibration_seconds": 2.7322988510131836,
+      "grad_error_sup": 1.548483563595937e-13,
+      "tolerance_met": true,
+      "fokker_planck_price_error_sup": 1.548483563595937e-13,
+      "linearised_vs_fokker_planck_sup": 1.1102230246251565e-16,
+      "mc_price_error_sup": 0.0004604073603321074,
+      "mc_std_error_max": 0.0002742932451650211,
+      "mc_max_abs_zscore": 2.7571617875314365,
+      "warm_start_newton_iterations": 2,
+      "warm_start_lbfgs_iterations": 2,
+      "warm_start_grad_error": 5.163647287531603e-12,
+      "beta_range": [
+        0.01,
+        0.3518756756668967
+      ]
+    },
+    "heston_price_std_error_max": 0.00029474141015418
+  }
+}

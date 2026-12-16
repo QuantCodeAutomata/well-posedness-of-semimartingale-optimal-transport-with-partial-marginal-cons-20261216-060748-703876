@@ -1,0 +1,212 @@
+{
+  "log_martingale": {
+    "rows": [
+      {
+        "price_distance": 0.004,
+        "lambda_distance": 0.4620436922201713,
+        "calibration_grad_error": 1.1102230246251565e-16,
+        "aw2_upper_bound": 0.012101497261860458,
+        "aw2_bound_via_max1T_Jn": 0.012509498561746204,
+        "J_n": 0.00015648755426633036,
+        "E_sup_sq_distance": 0.00019181211009059937,
+        "w2_marginals_at_maturities": [
+          0.004722583270676096,
+          0.010459101923257158
+        ],
+        "coupled_rms_distance_at_maturities": [
+          0.0044591544784256055,
+          0.011969497788746725
+        ],
+        "model_price_error_calibration_instruments": 0.002706672628492973
+      },
+      {
+        "price_distance": 0.002,
+        "lambda_distance": 0.20863077030411242,
+        "calibration_grad_error": 2.7755575615628914e-17,
+        "aw2_upper_bound": 0.005973241181893761,
+        "aw2_bound_via_max1T_Jn": 0.0061569556389005475,
+        "J_n": 3.790810273938925e-05,
+        "E_sup_sq_distance": 4.679297775072529e-05,
+        "w2_marginals_at_maturities": [
+          0.003001715445486857,
+          0.006401625122582111
+        ],
+        "coupled_rms_distance_at_maturities": [
+          0.0022193791170345397,
+          0.005897534200638895
+        ],
+        "model_price_error_calibration_instruments": 0.0013533363142465282
+      },
+      {
+        "price_distance": 0.001,
+        "lambda_distance": 0.1001235299560713,
+        "calibration_grad_error": 1.1102230246251565e-16,
+        "aw2_upper_bound": 0.0029495474681737453,
+        "aw2_bound_via_max1T_Jn": 0.0030365534998181972,
+        "J_n": 9.220657157258142e-06,
+        "E_sup_sq_distance": 1.1514236694717652e-05,
+        "w2_marginals_at_maturities": [
+          0.0023956398605574363,
+          0.00491384333627784
+        ],
+        "coupled_rms_distance_at_maturities": [
+          0.001109878993925287,
+          0.002913361910094234
+        ],
+        "model_price_error_calibration_instruments": 0.000676668157123389
+      },
+      {
+        "price_distance": 0.0005,
+        "lambda_distance": 0.04948552247559936,
+        "calibration_grad_error": 1.3877787807814457e-16,
+        "aw2_upper_bound": 0.0014669329464901246,
+        "aw2_bound_via_max1T_Jn": 0.0015097544870438543,
+        "J_n": 2.2793586111490516e-06,
+        "E_sup_sq_distance": 2.86786752159792e-06,
+        "w2_marginals_at_maturities": [
+          0.002215689577130094,
+          0.004422287437142839
+        ],
+        "coupled_rms_distance_at_maturities": [
+          0.0005555057211502753,
+          0.0014492996109767083
+        ],
+        "model_price_error_calibration_instruments": 0.00033833407856173614
+      },
+      {
+        "price_distance": 0.00025,
+        "lambda_distance": 0.024672128583375745,
+        "calibration_grad_error": 3.0383195959160503e-12,
+        "aw2_upper_bound": 0.0007319517257542009,
+        "aw2_bound_via_max1T_Jn": 0.0007532622828839008,
+        "J_n": 5.674040668154657e-07,
+        "E_sup_sq_distance": 7.162762578630784e-07,
+        "w2_marginals_at_maturities": [
+          0.002166179110858689,
+          0.00425710181096316
+        ],
+        "coupled_rms_distance_at_maturities": [
+          0.0002779318536046404,
+          0.0007229942420108743
+        ],
+        "model_price_error_calibration_instruments": 0.00016916704165673146
+      }
+    ],
+    "loglog_slope_aw2_vs_price_distance": 1.012029753649721,
+    "aw2_bound_monotone_decreasing": true,
+    "bound_ratio_smallest_over_largest": 0.060484393783325305,
+    "lambda_star": [
+      -0.23097959279701313,
+      -0.15676399368053784,
+      -0.2028173563790549,
+      1.0913306386439934,
+      -0.02957433367896243,
+      0.813008208394478
+    ]
+  },
+  "box_quadratic": {
+    "rows": [
+      {
+        "price_distance": 0.004,
+        "lambda_distance": 0.024410671820847545,
+        "calibration_grad_error": 1.1934897514720433e-15,
+        "aw2_upper_bound": 0.011220377289920598,
+        "aw2_bound_via_max1T_Jn": 0.011323012506338305,
+        "J_n": 0.00012821061221869365,
+        "E_sup_sq_distance": 0.00020114986781791743,
+        "w2_marginals_at_maturities": [
+          0.004640562157490647,
+          0.010045831426951531
+        ],
+        "coupled_rms_distance_at_maturities": [
+          0.004419384289389634,
+          0.011685604333627211
+        ],
+        "model_price_error_calibration_instruments": 0.0027066726284931397
+      },
+      {
+        "price_distance": 0.002,
+        "lambda_distance": 0.010704273245847473,
+        "calibration_grad_error": 5.620504062164855e-14,
+        "aw2_upper_bound": 0.0056879254854348,
+        "aw2_bound_via_max1T_Jn": 0.005740807445738527,
+        "J_n": 3.2956870129046914e-05,
+        "E_sup_sq_distance": 5.152627376061242e-05,
+        "w2_marginals_at_maturities": [
+          0.0030370306776531034,
+          0.006154212497078485
+        ],
+        "coupled_rms_distance_at_maturities": [
+          0.0023013320464944616,
+          0.005887258834328872
+        ],
+        "model_price_error_calibration_instruments": 0.0013533363142522459
+      },
+      {
+        "price_distance": 0.001,
+        "lambda_distance": 0.004883353394153115,
+        "calibration_grad_error": 1.6764367671839864e-14,
+        "aw2_upper_bound": 0.002897883895707497,
+        "aw2_bound_via_max1T_Jn": 0.0029244805217456663,
+        "J_n": 8.552586322069804e-06,
+        "E_sup_sq_distance": 1.3446208791531688e-05,
+        "w2_marginals_at_maturities": [
+          0.002401283794641218,
+          0.004629009950831337
+        ],
+        "coupled_rms_distance_at_maturities": [
+          0.0012159296556816667,
+          0.0029940757563522973
+        ],
+        "model_price_error_calibration_instruments": 0.0006766681571247213
+      },
+      {
+        "price_distance": 0.0005,
+        "lambda_distance": 0.0023006530500663557,
+        "calibration_grad_error": 5.9674487573602164e-15,
+        "aw2_upper_bound": 0.0014526194838961931,
+        "aw2_bound_via_max1T_Jn": 0.0014659135234595681,
+        "J_n": 2.1489024582616456e-06,
+        "E_sup_sq_distance": 3.384469821790363e-06,
+        "w2_marginals_at_maturities": [
+          0.0021620693603488774,
+          0.004085436099151251
+        ],
+        "coupled_rms_distance_at_maturities": [
+          0.0006088336926381872,
+          0.0014996340893937397
+        ],
+        "model_price_error_calibration_instruments": 0.00033833407856209696
+      },
+      {
+        "price_distance": 0.00025,
+        "lambda_distance": 0.0011119644993345975,
+        "calibration_grad_error": 7.13318293321663e-15,
+        "aw2_upper_bound": 0.0007272323494031701,
+        "aw2_bound_via_max1T_Jn": 0.0007338790313727814,
+        "J_n": 5.385784326886519e-07,
+        "E_sup_sq_distance": 8.474768132773067e-07,
+        "w2_marginals_at_maturities": [
+          0.002075734351798127,
+          0.0038940308326517944
+        ],
+        "coupled_rms_distance_at_maturities": [
+          0.00030472227264252775,
+          0.0007494507197919815
+        ],
+        "model_price_error_calibration_instruments": 0.00016916703928795962
+      }
+    ],
+    "loglog_slope_aw2_vs_price_distance": 0.9864367732098644,
+    "aw2_bound_monotone_decreasing": true,
+    "bound_ratio_smallest_over_largest": 0.06481353795976645,
+    "lambda_star": [
+      -0.011042060733791043,
+      -0.008112242575802658,
+      -0.011264611648991991,
+      0.06062432491844316,
+      0.0005526202586676365,
+      0.023944629090432185
+    ]
+  }
+}
