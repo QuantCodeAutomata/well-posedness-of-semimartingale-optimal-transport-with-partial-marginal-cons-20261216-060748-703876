@@ -1,0 +1,86 @@
+{
+  "log_martingale": {
+    "grid_points": 61,
+    "steps_per_interval": 15,
+    "primal_value_V": 0.03125637112738835,
+    "primal_status": "optimal",
+    "dual_value_D": 0.031256365916347756,
+    "abs_gap_V_minus_D": 5.21104059209021e-09,
+    "rel_gap_V_minus_D": 1.667193366636626e-07,
+    "dual_grad_error": 5.1635362652291406e-12,
+    "lambda_star": [
+      -0.24256915200169324,
+      -0.16857212287343862,
+      -0.2124543156677192,
+      1.0967222432708417,
+      -0.014654389340416718,
+      0.8108906211775971
+    ],
+    "reference_flow_cost_upper_bound": 0.04278808531171682,
+    "weak_duality_random_lambdas": 200,
+    "weak_duality_violations_vs_V": 0,
+    "weak_duality_violations_vs_reference_cost": 0,
+    "weak_duality_min_gap": 0.04341224076533865,
+    "weak_duality_best_random_dual": -0.012155869637950303,
+    "primal_price_residual": 4.227839189852034e-10,
+    "primal_cost_le_reference_cost": true,
+    "infeasible_prices_primal": "convex primal program failed: infeasible",
+    "dual_along_ray_for_infeasible_prices": [
+      0.4967444849309691,
+      2.29303377582997,
+      10.469523508392843,
+      50.88793379978807
+    ],
+    "lemma2": {
+      "sup_abs_H_at_0": 0.0,
+      "max_increment_by_eps": {
+        "0.1": 0.05398724381780218,
+        "0.01": 0.005398808730540772,
+        "0.001": 0.000539881675369891,
+        "0.0001": 5.398817552082491e-05
+      }
+    }
+  },
+  "box_quadratic": {
+    "grid_points": 61,
+    "steps_per_interval": 15,
+    "primal_value_V": 0.0012963417616108051,
+    "primal_status": "optimal",
+    "dual_value_D": 0.0012963205529124364,
+    "abs_gap_V_minus_D": 2.120869836870487e-08,
+    "rel_gap_V_minus_D": 1.636068973916629e-05,
+    "dual_grad_error": 2.0816681711721685e-16,
+    "lambda_star": [
+      -0.012880274063041496,
+      -0.008693120339761981,
+      -0.012462376395283952,
+      0.06251224368409848,
+      0.000987723484946637,
+      0.024390218080691712
+    ],
+    "reference_flow_cost_upper_bound": 0.0022851562499999942,
+    "weak_duality_random_lambdas": 200,
+    "weak_duality_violations_vs_V": 0,
+    "weak_duality_violations_vs_reference_cost": 0,
+    "weak_duality_min_gap": 0.2756062813483635,
+    "weak_duality_best_random_dual": -0.2743099395867527,
+    "primal_price_residual": 6.493666715456925e-12,
+    "primal_cost_le_reference_cost": true,
+    "infeasible_prices_primal": "convex primal program failed: infeasible",
+    "dual_along_ray_for_infeasible_prices": [
+      0.391112752066315,
+      1.8287488490853099,
+      9.006599917731059,
+      44.893958898096884
+    ],
+    "lemma2": {
+      "sup_abs_H_at_0": 0.0,
+      "max_increment_by_eps": {
+        "0.1": 0.06600000000000072,
+        "0.01": 0.006600000000000605,
+        "0.001": 0.0006600000000007711,
+        "0.0001": 6.600000000034356e-05
+      }
+    }
+  }
+}

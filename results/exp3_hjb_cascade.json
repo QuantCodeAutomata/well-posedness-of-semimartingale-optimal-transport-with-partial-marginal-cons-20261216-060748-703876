@@ -1,0 +1,170 @@
+{
+  "log_martingale": {
+    "grid_points": 401,
+    "steps_per_interval": 100,
+    "cascade_residuals": {
+      "max_hjb_residual": 8.497393699867083e-14,
+      "max_interface_residual": 2.220446049250313e-16
+    },
+    "comparison_principle": {
+      "min_phi_b_minus_phi_a": -2.8584793808967984e-21
+    },
+    "newton_uniqueness_max_diff": 6.583622536027178e-14,
+    "convexity_violations": 0,
+    "convexity_triples": 200,
+    "convexity_min_margin": 5.702935899903894e-05,
+    "phi0_max_lipschitz_ratio": 0.3853577892098621,
+    "dual_attainment": {
+      "grad_errors": [
+        5.81325265702759e-12,
+        6.945777286659904e-12,
+        2.2341850591800494e-13,
+        1.3891943151378428e-12
+      ],
+      "values": [
+        0.0310825255017792,
+        0.03108252550177923,
+        0.031082525501779257,
+        0.031082525501779285
+      ],
+      "max_lambda_spread": 3.64243080142046e-10,
+      "newton_iterations": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "lambda_star": [
+      -0.23097959279701313,
+      -0.15676399368053784,
+      -0.2028173563790549,
+      1.0913306386439934,
+      -0.02957433367896243,
+      0.813008208394478
+    ],
+    "D_HJB": 0.0310825255017792,
+    "grad_phi0_equals_pi_error": 5.81325265702759e-12,
+    "regular_dual": [
+      {
+        "eps": 0.1,
+        "D_reg": -0.26891747449822084,
+        "D_HJB": 0.0310825255017792,
+        "D_HJB_minus_D_reg": 0.30000000000000004,
+        "equals_eps_T_plus_P": 0.0
+      },
+      {
+        "eps": 0.01,
+        "D_reg": 0.0010825255017792024,
+        "D_HJB": 0.0310825255017792,
+        "D_HJB_minus_D_reg": 0.03,
+        "equals_eps_T_plus_P": 0.0
+      },
+      {
+        "eps": 0.001,
+        "D_reg": 0.028082525501779202,
+        "D_HJB": 0.0310825255017792,
+        "D_HJB_minus_D_reg": 0.002999999999999999,
+        "equals_eps_T_plus_P": 8.673617379884035e-19
+      },
+      {
+        "eps": 0.0001,
+        "D_reg": 0.0307825255017792,
+        "D_HJB": 0.0310825255017792,
+        "D_HJB_minus_D_reg": 0.00030000000000000165,
+        "equals_eps_T_plus_P": 1.6263032587282567e-18
+      }
+    ],
+    "optimality_conditions": {
+      "rho_weighted_rms_alpha_error": 3.3527590688804527e-06,
+      "rho_weighted_rms_beta_error": 6.705518137760905e-06,
+      "rho_weighted_rms_beta_scale": 0.08688835885604614,
+      "fenchel_defect_V_plus_Phi0_minus_lambda_pi": 5.211040599029104e-09,
+      "primal_value": 0.03125637112738835
+    }
+  },
+  "box_quadratic": {
+    "grid_points": 401,
+    "steps_per_interval": 100,
+    "cascade_residuals": {
+      "max_hjb_residual": 7.831723550927316e-14,
+      "max_interface_residual": 2.220446049250313e-16
+    },
+    "comparison_principle": {
+      "min_phi_b_minus_phi_a": 1.5495309395957597e-54
+    },
+    "newton_uniqueness_max_diff": 7.598088824778415e-16,
+    "convexity_violations": 0,
+    "convexity_triples": 200,
+    "convexity_min_margin": 4.0038368398429e-05,
+    "phi0_max_lipschitz_ratio": 0.5766162543684678,
+    "dual_attainment": {
+      "grad_errors": [
+        7.771561172376096e-16,
+        3.3306690738754696e-16,
+        1.4988010832439613e-15,
+        3.219646771412954e-15
+      ],
+      "values": [
+        0.0012662758678897911,
+        0.0012662758678897903,
+        0.0012662758678897903,
+        0.0012662758678897903
+      ],
+      "max_lambda_spread": 1.0118858875807213e-14,
+      "newton_iterations": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "lambda_star": [
+      -0.011042060733791043,
+      -0.008112242575802658,
+      -0.011264611648991991,
+      0.06062432491844316,
+      0.0005526202586676365,
+      0.023944629090432185
+    ],
+    "D_HJB": 0.0012662758678897911,
+    "grad_phi0_equals_pi_error": 7.771561172376096e-16,
+    "regular_dual": [
+      {
+        "eps": 0.1,
+        "D_reg": -0.29873372413211025,
+        "D_HJB": 0.0012662758678897911,
+        "D_HJB_minus_D_reg": 0.30000000000000004,
+        "equals_eps_T_plus_P": 0.0
+      },
+      {
+        "eps": 0.01,
+        "D_reg": -0.028733724132110207,
+        "D_HJB": 0.0012662758678897911,
+        "D_HJB_minus_D_reg": 0.03,
+        "equals_eps_T_plus_P": 0.0
+      },
+      {
+        "eps": 0.001,
+        "D_reg": -0.001733724132110209,
+        "D_HJB": 0.0012662758678897911,
+        "D_HJB_minus_D_reg": 0.003,
+        "equals_eps_T_plus_P": 0.0
+      },
+      {
+        "eps": 0.0001,
+        "D_reg": 0.0009662758678897911,
+        "D_HJB": 0.0012662758678897911,
+        "D_HJB_minus_D_reg": 0.00030000000000000003,
+        "equals_eps_T_plus_P": 0.0
+      }
+    ],
+    "optimality_conditions": {
+      "rho_weighted_rms_alpha_error": 2.3839392607272766e-05,
+      "rho_weighted_rms_beta_error": 9.713316804262594e-05,
+      "rho_weighted_rms_beta_scale": 0.0732266871852937,
+      "fenchel_defect_V_plus_Phi0_minus_lambda_pi": 2.120869836870487e-08,
+      "primal_value": 0.0012963417616108051
+    }
+  }
+}

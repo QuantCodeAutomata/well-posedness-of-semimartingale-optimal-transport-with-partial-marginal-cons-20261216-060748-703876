@@ -40,9 +40,9 @@ EXP1_PATHS = 200_000  # Monte Carlo paths of the path-dependent law P
 EXP1_STEPS = 200  # Euler-Maruyama steps on [0, T]
 EXP1_BINS = 60  # bins of the conditional-expectation estimator E[alpha_t | X_t = x]
 EXP1_BETA_BASE = 0.09  # beta_t = base + amp * tanh(running mean of X): path-dependent variance
-EXP1_BETA_AMP = 0.05  # amplitude of the path dependence of beta_t
+EXP1_BETA_AMP = 0.08  # amplitude of the path dependence of beta_t
 EXP1_ALPHA_SCALE = 0.5  # alpha_t = -scale * beta_t + drift from the running max (non-martingale drift)
-EXP1_DRIFT_RUNMAX = -0.1  # coefficient of the running maximum in alpha_t
+EXP1_DRIFT_RUNMAX = -0.3  # coefficient of the running maximum in alpha_t
 EXP1_TEST_FUNCTIONS = 3  # number of smooth test functions of the weak Fokker-Planck check
 
 # ---------------------------------------------------------------- exp 2: duality
